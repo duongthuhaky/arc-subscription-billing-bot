@@ -1,0 +1,13 @@
+{
+  "name": "arc-subscription-billing-bot",
+  "version": "1.0.0",
+  "description": "Automate recurring subscription billing reminders and payment retries for ArcSub merchants.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "viem": "^2.22.16"
+  }
+}
